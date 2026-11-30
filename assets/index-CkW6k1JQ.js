@@ -140,9 +140,7 @@ notes, subject-wise writing and revision.<br>
 • Geometry box or ruler: Useful for courses involving mathematics, graphs,
 diagrams or technical subjects.<br>
 • Calculator: Depending on the course and whether it is permitted.<br>
-• A pencil pouch: For keeping everyday writing tools together.<o:p></o:p></span></p>
-
-<p class="MsoNormal"><span lang="EN-US">Quick checklist for college students:<br><br><o:p></o:p></span></p>
+• A pencil pouch: For keeping everyday writing tools together.</span></p><p class="MsoNormal"><span lang="EN-US"><br><o:p></o:p></span></p>
 
 </h2><h1><span lang="EN-US">7. Your complete back-to-school stationery checklist<o:p></o:p></span></h1><h2>
 
