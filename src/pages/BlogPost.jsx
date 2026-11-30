@@ -14,7 +14,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import { getBlogBySlug, getRelatedBlogs } from '../data/blogs';
-import { getAssetUrl } from '../utils/assetUrl';
+import { getAssetUrl, resolveHtmlAssetUrls } from '../utils/assetUrl';
 import { getWhatsAppLink } from '../data/info';
 
 const BlogPost = () => {
@@ -179,7 +179,7 @@ const BlogPost = () => {
         {blog.content ? (
           <div
             className="blog-rich-content text-textSecondary text-base sm:text-lg leading-relaxed font-sans"
-            dangerouslySetInnerHTML={{ __html: blog.content }}
+            dangerouslySetInnerHTML={{ __html: resolveHtmlAssetUrls(blog.content) }}
           />
         ) : blog.sections && blog.sections.length > 0 ? (
           <div className="space-y-10 text-textSecondary leading-relaxed font-sans">
