@@ -48,7 +48,7 @@ const Home = () => {
             <div className="hidden lg:block relative">
               <div className="aspect-[4/3] rounded-lg overflow-hidden border border-border shadow-xl">
                 <img 
-                  src={getAssetUrl('/assets/stationery_hero_v3.png')} 
+                  src={getAssetUrl('/assets/stationery_hero_v3.webp')} 
                   alt="Premium stationery collection flatlay" 
                   className="w-full h-full object-cover"
                 />
@@ -110,7 +110,7 @@ const Home = () => {
             <div className="relative">
               <div className="aspect-[4/5] rounded-t-full rounded-b-lg overflow-hidden border border-border p-2 bg-surface">
                 <img 
-                  src={getAssetUrl('/assets/jaipur_market.jpg')} 
+                  src={getAssetUrl('/assets/jaipur_market.webp')} 
                   alt="Tripolia Bazar, old Jaipur city market architecture" 
                   className="w-full h-full object-cover rounded-t-full rounded-b opacity-90"
                 />

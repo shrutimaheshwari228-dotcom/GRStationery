@@ -18,7 +18,7 @@ export const blogs = [
     "readTime": "9 min read",
     "category": "School & College",
     "author": "GR & Company Editorial",
-    "image": "/assets/stationery_hero_v3.png",
+    "image": "/assets/stationery_hero_v3.webp",
     "featured": true,
     "tags": [
       "School Essentials",
@@ -111,7 +111,7 @@ export const blogs = [
     "readTime": "4 min read",
     "category": "Buying Guides",
     "author": "GR & Company Editorial",
-    "image": "/assets/gallery_writing.jpg",
+    "image": "/assets/gallery_writing.webp",
     "featured": false,
     "tags": [
       "Graphite",
@@ -180,7 +180,7 @@ export const blogs = [
     "readTime": "4 min read",
     "category": "Office Stationery",
     "author": "GR & Company Editorial",
-    "image": "/assets/gallery_office.jpg",
+    "image": "/assets/gallery_office.webp",
     "featured": false,
     "tags": [
       "Office Supplies",
@@ -249,7 +249,7 @@ export const blogs = [
     "readTime": "6 min read",
     "category": "Art & Craft",
     "author": "GR & Company Editorial",
-    "image": "/assets/gallery_art.jpg",
+    "image": "/assets/gallery_art.webp",
     "featured": false,
     "tags": [
       "Art Supplies",

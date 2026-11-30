@@ -2,7 +2,7 @@ export const defaultSeoConfig = {
   "global": {
     "siteName": "GR & Company Stationery",
     "baseUrl": "https://shrutimaheshwari228-dotcom.github.io/GRStationery",
-    "defaultOgImage": "/assets/stationery_hero_v3.png",
+    "defaultOgImage": "/assets/stationery_hero_v3.webp",
     "defaultRobots": "index, follow",
     "googleSiteVerification": "",
     "bingSiteVerification": "",
@@ -18,7 +18,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Find the Best Stationery Shop in Jaipur | GR & Company",
       "ogDescription": "Find popular stationery brands at GR & Company. Explore a wide range of school essentials, office supplies, notebooks, registers and art materials.",
-      "ogImage": "/assets/stationery_hero_v3.png",
+      "ogImage": "/assets/stationery_hero_v3.webp",
       "ogType": "website",
       "priority": "1.0",
       "changefreq": "weekly"
@@ -31,7 +31,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "About GR & Company Stationery | Jaipur",
       "ogDescription": "Learn about our heritage, values, and wide collection of authentic stationery brands in Jaipur.",
-      "ogImage": "/assets/jaipur_market.jpg",
+      "ogImage": "/assets/jaipur_market.webp",
       "ogType": "website",
       "priority": "0.8",
       "changefreq": "monthly"
@@ -44,7 +44,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Shop Stationery by Brand | GR & Company Jaipur",
       "ogDescription": "Explore pens, pencils, notebooks, crayons, and art kits from India's most trusted stationery brands.",
-      "ogImage": "/assets/stationery_hero_v3.png",
+      "ogImage": "/assets/stationery_hero_v3.webp",
       "ogType": "website",
       "priority": "0.9",
       "changefreq": "weekly"
@@ -57,7 +57,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Gallery | GR & Company Stationery Jaipur",
       "ogDescription": "A visual glimpse into our curated product range and the Old Jaipur heritage of GR & Company Stationery.",
-      "ogImage": "/assets/gallery_art.jpg",
+      "ogImage": "/assets/gallery_art.webp",
       "ogType": "website",
       "priority": "0.7",
       "changefreq": "monthly"
@@ -70,7 +70,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Special Offers & Bulk Enquiries | GR & Company",
       "ogDescription": "Explore seasonal offers and institutional bulk stationery enquiries at GR & Company, Jaipur.",
-      "ogImage": "/assets/gallery_office.jpg",
+      "ogImage": "/assets/gallery_office.webp",
       "ogType": "website",
       "priority": "0.8",
       "changefreq": "weekly"
@@ -83,7 +83,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Help & FAQs | GR & Company Stationery",
       "ogDescription": "Everything you need to know about enquiring for retail and bulk stationery at GR & Company.",
-      "ogImage": "/assets/stationery_hero_v3.png",
+      "ogImage": "/assets/stationery_hero_v3.webp",
       "ogType": "website",
       "priority": "0.6",
       "changefreq": "monthly"
@@ -96,7 +96,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Contact Us | GR & Company Stationery Jaipur",
       "ogDescription": "Visit our store in Jaipur or send an instant WhatsApp enquiry for school, office, and art stationery.",
-      "ogImage": "/assets/jaipur_market.jpg",
+      "ogImage": "/assets/jaipur_market.webp",
       "ogType": "website",
       "priority": "0.8",
       "changefreq": "monthly"
@@ -109,7 +109,7 @@ export const defaultSeoConfig = {
       "robots": "index, follow",
       "ogTitle": "Stationery Guides & Buying Tips | GR & Company Jaipur",
       "ogDescription": "Expert advice on pens, notebooks, school essentials, and bulk stationery from Jaipur's trusted store.",
-      "ogImage": "/assets/stationery_hero_v3.png",
+      "ogImage": "/assets/stationery_hero_v3.webp",
       "ogType": "website",
       "priority": "0.8",
       "changefreq": "weekly"
@@ -141,7 +141,7 @@ export const defaultSeoConfig = {
     "openingHours": "Mo-Sa 10:00-20:00",
     "latitude": "26.9239",
     "longitude": "75.8267",
-    "image": "/assets/stationery_hero_v3.png",
+    "image": "/assets/stationery_hero_v3.webp",
     "sameAs": []
   },
   "robotsTxt": {

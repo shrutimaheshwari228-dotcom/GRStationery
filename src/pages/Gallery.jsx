@@ -4,27 +4,27 @@ import { getAssetUrl } from '../utils/assetUrl';
 const Gallery = () => {
   const images = [
     {
-      url: "/assets/stationery_hero_v3.png",
+      url: "/assets/stationery_hero_v3.webp",
       caption: "Vibrant School & Office Stationery"
     },
     {
-      url: "/assets/gallery_art.jpg",
+      url: "/assets/gallery_art.webp",
       caption: "Art and craft supplies"
     },
     {
-      url: "/assets/gallery_office.jpg",
+      url: "/assets/gallery_office.webp",
       caption: "Office desk essentials"
     },
     {
-      url: "/assets/gallery_notebooks.jpg",
+      url: "/assets/gallery_notebooks.webp",
       caption: "Notebooks and paper products"
     },
     {
-      url: "/assets/gallery_writing.jpg",
+      url: "/assets/gallery_writing.webp",
       caption: "Writing instruments"
     },
     {
-      url: "/assets/jaipur_market.jpg",
+      url: "/assets/jaipur_market.webp",
       caption: "Old Jaipur architectural details"
     }
   ];
